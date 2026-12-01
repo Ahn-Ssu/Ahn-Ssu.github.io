@@ -89,7 +89,7 @@
       var li = h('li', null,
         h('span', { class: 'date', text: '[' + a.year + ']' }),
         document.createTextNode(' '),
-        h('strong', { text: a.title }),
+        a.url ? h('strong', null, link(a.title, a.url)) : h('strong', { text: a.title }),
         document.createTextNode(', ' + a.where),
         a.note ? h('div', { class: 'sub', text: a.note }) : null);
       al.appendChild(li);
@@ -131,8 +131,9 @@
   }
 
   function pubNode(p) {
+    var still = p.imgStill && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var thumb = p.img
-      ? h('img', { class: 'thumb', src: p.img, alt: '', loading: 'lazy' })
+      ? h('img', { class: 'thumb', src: still ? p.imgStill : p.img, alt: '', loading: 'lazy' })
       : h('div', { class: 'thumb thumb-tile', 'aria-hidden': 'true', text: p.short || '' });
 
     var venue = h('p', { class: 'venue' }, document.createTextNode(p.venue || ''));
@@ -168,6 +169,19 @@
   }
   list('publications', 'Publications', S.pubs);
   list('preprints', 'Preprints', S.preprints);
+
+  // ---------- Coming soon (task only) ----------
+  if (S.soon && S.soon.length) {
+    var ssn = show('soon');
+    ssn.appendChild(heading('Coming soon'));
+    var sl = h('ul', { class: 'pubs' });
+    S.soon.forEach(function (x) {
+      sl.appendChild(h('li', { class: 'pub' },
+        h('div', { class: 'thumb thumb-tile thumb-soon', 'aria-hidden': 'true', text: 'Coming soon' }),
+        h('div', { class: 'body' }, h('p', { class: 'soon-task', text: x.task }))));
+    });
+    ssn.appendChild(sl);
+  }
 
   // ---------- Footer ----------
   var f = document.getElementById('footer');

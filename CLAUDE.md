@@ -17,9 +17,10 @@ Do these in order. Ask the user for anything missing; never invent authors, link
    It builds `../<slug>`, creates `Ahn-Ssu/<slug>` on GitHub, pushes, and enables Pages.
    Use `--dry-run` to only build the folder.
 5. Put the teaser figure in the new repo at `assets/teaser.png` (hidden automatically if missing), commit and push there.
-6. In `data.js` set `slug: '<slug>'` on the paper (the `[ Project ]` link is added automatically) and, if available, `img: 'assets/thumbs/<slug>.png'` (about 300x200).
-7. Update `updated`, add a News line if worth it, commit and push this repo.
-8. Verify: open `https://ahn-ssu.github.io/<slug>/` (Pages can take about a minute) and the homepage; check the Project link works.
+6. Thumbnail: take Figure 1 (or the most explanatory figure) from the camera-ready PDF, crop it, and fit it onto a white 600x400 canvas (3:2) saved as `assets/thumbs/<slug>.png`. Render the PDF page at about 200 dpi (`pdftoppm -r 200` or PyMuPDF), crop without the caption. Look at the result before using it.
+7. In `data.js` set `slug: '<slug>'` on the paper (the `[ Project ]` link is added automatically) and `img: 'assets/thumbs/<slug>.png'`.
+8. Update `updated`, add a News line if worth it, commit and push this repo.
+9. Verify: open `https://ahn-ssu.github.io/<slug>/` (Pages can take about a minute) and the homepage; check the Project link works.
 
 ## Rules
 

@@ -4,15 +4,15 @@ window.SITE = {
   name: 'Suhyun Ahn',
   role: 'Ph.D. student',
   affiliation: { text: 'School of Computing, KAIST', url: 'https://cs.kaist.ac.kr' },
-  lab: { text: 'CGV Lab', url: '' },
+  lab: { text: 'CGV Lab', url: 'https://cgv.kaist.ac.kr/' },
   advisor: { text: 'Prof. Jinah Park', url: '' },
   photo: '',            // e.g. 'assets/photo.jpg'. Empty = initials circle.
   bio: [
     'I work on generative models for longitudinal brain MRI: synthesizing how a brain changes with age and disease, and testing whether synthetic scans are anatomically trustworthy.',
     'Most of my papers sit between two questions. How do we build generators that respect individual anatomy, and how do we evaluate them beyond image similarity?'
   ],
-  links: { email: '', scholar: '', github: '', linkedin: '', dblp: 'https://dblp.org/search?q=Suhyun%20Ahn%20Jinah%20Park', cv: '' },
-  updated: 'November 2026',
+  links: { email: '', scholar: 'https://scholar.google.com/citations?user=J-VtmP4AAAAJ', github: '', linkedin: 'https://www.linkedin.com/in/suhyun-ahn-5583ab279/', dblp: 'https://dblp.org/search?q=Suhyun%20Ahn%20Jinah%20Park', cv: '' },
+  updated: 'December 2026',
 
   // A paper with  slug: 'vcm'  gets a [ Project ] link to projectBase + 'vcm/'.
   // Create that page with tools/new_paper.py (see CLAUDE.md).
@@ -20,7 +20,7 @@ window.SITE = {
 
   // Months are unknown, so dates are years only. Use e.g. 'Sep 2026' once you fill them in.
   news: [
-    { date: '2026', html: 'Our team <b>CGVision</b> won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026.' },
+    { date: '2026', html: 'Our team <b>CGVision</b> won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>).' },
     { date: '2026', html: '“Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” was accepted as an <b>oral</b> at the 2nd BISCUIT Workshop, ECCV 2026.' },
     { date: '2026', html: '“Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” was accepted as an <b>oral</b> at ISBI 2026.' },
     { date: '2025', html: '“Are Medical Image Generative Models Biologically Trustworthy?” received the <b>Best Paper Award</b> at the 1st BISCUIT Workshop, ICCV 2025.' },
@@ -28,7 +28,7 @@ window.SITE = {
   ],
 
   awards: [
-    { year: 2026, title: '1st place, Open Track', where: 'FOMO26 Challenge at MICCAI 2026', note: 'Team CGVision' },
+    { year: 2026, title: '1st place, Open Track', where: 'FOMO26 Challenge at MICCAI 2026', note: 'Team CGVision', url: 'https://fomo26.github.io/results/' },
     { year: 2025, title: 'Best Paper Award', where: '1st BISCUIT Workshop at ICCV 2025', note: 'Are Medical Image Generative Models Biologically Trustworthy?' }
   ],
 
@@ -41,28 +41,28 @@ window.SITE = {
     {
       title: 'Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
-      venue: '2nd BISCUIT Workshop at ECCV 2026', short: 'ECCVW 2026', img: '',
+      venue: '2nd BISCUIT Workshop at ECCV 2026', short: 'ECCVW 2026', img: 'assets/thumbs/rethinking.png',
       tags: [{ text: 'Oral', kind: 'oral' }, { text: 'Best paper candidate', kind: 'candidate' }, { text: 'Workshop', kind: 'plain' }],
       links: {}
     },
     {
       title: 'Adaptability of Vision Foundation Models for 3D Medical Image Segmentation',
-      authors: ['Suhyun Ahn', '…'],
-      venue: 'IEEE Open Journal of Signal Processing (presented at ICASSP 2026)', short: 'OJSP 2026', img: '',
+      authors: ['Suhyun Ahn', 'Donggyu Lee', 'Jinah Park'],
+      venue: 'IEEE Open Journal of Signal Processing (presented at ICASSP 2026)', short: 'OJSP 2026', img: 'assets/thumbs/ojsp.png',
       tags: [],
       links: {}
     },
     {
       title: 'Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation',
       authors: ['Woohyun Jeong', 'Suhyun Ahn', 'Jinah Park'],
-      venue: 'ISBI 2026', short: 'ISBI 2026', img: '',
+      venue: 'ISBI 2026', short: 'ISBI 2026', img: 'assets/thumbs/shape-guided.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
       links: {}
     },
     {
       title: 'Towards Brain MRI Foundation Models for the Clinic: Findings from the FOMO25 Challenge',
       authors: ['Asbjørn Munk', '…', 'Suhyun Ahn', '…', 'Jinah Park', '…', 'Mads Nielsen'],
-      venue: 'arXiv 2026 (FOMO25 Challenge, MICCAI 2025)', short: 'arXiv 2026', img: '',
+      venue: 'arXiv 2026 (FOMO25 Challenge, MICCAI 2025)', short: 'arXiv 2026', img: 'assets/thumbs/fomo25-pca.png',
       tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2604.11679' }
     },
@@ -70,31 +70,38 @@ window.SITE = {
       title: 'BrainODE: Neural Shape Dynamics for Age- and Disease-aware Brain Trajectories',
       authors: ['Wonjung Park*', 'Suhyun Ahn*', 'Maria del C. Valdés Hernández', 'Susana Muñoz Maniega', 'Jinah Park'],
       equal: true,
-      venue: 'NeurIPS 2025', short: 'NeurIPS 2025', img: '',
+      venue: 'NeurIPS 2025', short: 'NeurIPS 2025', img: 'assets/thumbs/brainode.png',
       tags: [],
       links: {}
     },
     {
       title: 'Are Medical Image Generative Models Biologically Trustworthy?',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jinah Park'],
-      venue: '1st BISCUIT Workshop at ICCV 2025', short: 'ICCVW 2025', img: '',
+      venue: '1st BISCUIT Workshop at ICCV 2025', short: 'ICCVW 2025', img: 'assets/thumbs/trust.png',
       tags: [{ text: 'Best Paper Award', kind: 'award' }, { text: 'Workshop', kind: 'plain' }],
       links: {}
     },
     {
       title: 'SAM3X: Efficient 3D-Aware Network for Medical Image Segmentation Using SAM',
       authors: ['Donggyu Lee', 'Suhyun Ahn', 'Seunghyuck Park', 'Jinah Park'],
-      venue: 'ISBI 2025', short: 'ISBI 2025', img: '',
+      venue: 'ISBI 2025', short: 'ISBI 2025', img: 'assets/thumbs/sam3x.png',
       tags: [],
       links: {}
     },
     {
       title: 'Volumetric Conditioning Module to Control Pretrained Diffusion Models for 3D Medical Images',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jihoon Cho', 'Jinah Park'],
-      venue: 'WACV 2025', short: 'WACV 2025', img: '',
+      venue: 'WACV 2025', short: 'WACV 2025', img: 'assets/thumbs/vcm.webp', imgStill: 'assets/thumbs/vcm-still.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
       links: { arxiv: 'https://arxiv.org/abs/2410.21826' }
     }
+  ],
+
+  // Under-review work: task only. No titles, method names, venues, results or figures.
+  soon: [
+    { task: 'Controllable 3D medical image generation conditioned on anatomical surface meshes.' },
+    { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.' },
+    { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' }
   ],
 
   // arXiv-only work (from DBLP). Delete the ones you do not want on the page.
@@ -102,19 +109,19 @@ window.SITE = {
     {
       title: 'LV-Net: Anatomy-aware lateral ventricle shape modeling with a case study on Alzheimer\'s disease',
       authors: ['Wonjung Park', 'Suhyun Ahn', 'Jinah Park'],
-      venue: 'arXiv 2025', short: 'arXiv 2025', img: '', tags: [],
+      venue: 'arXiv 2025', short: 'arXiv 2025', img: 'assets/thumbs/lvnet.png', tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2508.06055' }
     },
     {
       title: 'Label-Efficient 3D Brain Segmentation via Complementary 2D Diffusion Models with Orthogonal Views',
       authors: ['Jihoon Cho', 'Suhyun Ahn', 'Beomju Kim', '…', 'Jonghye Woo', 'Jinah Park'],
-      venue: 'arXiv 2024', short: 'arXiv 2024', img: '', tags: [],
+      venue: 'arXiv 2024', short: 'arXiv 2024', img: 'assets/thumbs/labeleff.png', tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2407.12329' }
     },
     {
       title: 'Lateral Ventricle Shape Modeling using Peripheral Area Projection for Longitudinal Analysis',
       authors: ['Wonjung Park', 'Suhyun Ahn', 'Jinah Park'],
-      venue: 'arXiv 2024', short: 'arXiv 2024', img: '', tags: [],
+      venue: 'arXiv 2024', short: 'arXiv 2024', img: 'assets/thumbs/perinet.png', tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2410.07148' }
     }
   ]
