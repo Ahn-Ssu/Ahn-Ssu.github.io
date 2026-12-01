@@ -44,14 +44,14 @@ window.SITE = {
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
       venue: '2nd BISCUIT Workshop at ECCV 2026', short: 'ECCVW 2026', img: 'assets/thumbs/rethinking.png',
       tags: [{ text: 'Oral', kind: 'oral' }, { text: 'Best paper candidate', kind: 'candidate' }, { text: 'Workshop', kind: 'plain' }],
-      links: {}
+      links: { poster: 'assets/posters/rethinking.pdf' }
     },
     {
       title: 'Adaptability of Vision Foundation Models for 3D Medical Image Segmentation',
       authors: ['Suhyun Ahn', 'Donggyu Lee', 'Jinah Park'],
       venue: 'IEEE Open Journal of Signal Processing (presented at ICASSP 2026)', short: 'OJSP 2026', img: 'assets/thumbs/ojsp.png',
       tags: [],
-      links: {}
+      links: { poster: 'assets/posters/ojsp.pdf' }
     },
     {
       title: 'Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation',
@@ -73,28 +73,28 @@ window.SITE = {
       equal: true,
       venue: 'NeurIPS 2025', short: 'NeurIPS 2025', img: 'assets/thumbs/brainode.png',
       tags: [],
-      links: {}
+      links: { poster: 'assets/posters/brainode.pdf' }
     },
     {
       title: 'Are Medical Image Generative Models Biologically Trustworthy?',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jinah Park'],
       venue: '1st BISCUIT Workshop at ICCV 2025', short: 'ICCVW 2025', img: 'assets/thumbs/trust.png',
       tags: [{ text: 'Best Paper Award', kind: 'award' }, { text: 'Workshop', kind: 'plain' }],
-      links: {}
+      links: { poster: 'assets/posters/trust.pdf' }
     },
     {
       title: 'SAM3X: Efficient 3D-Aware Network for Medical Image Segmentation Using SAM',
       authors: ['Donggyu Lee', 'Suhyun Ahn', 'Seunghyuck Park', 'Jinah Park'],
       venue: 'ISBI 2025', short: 'ISBI 2025', img: 'assets/thumbs/sam3x.png',
       tags: [],
-      links: {}
+      links: { poster: 'assets/posters/sam3x.pdf' }
     },
     {
       title: 'Volumetric Conditioning Module to Control Pretrained Diffusion Models for 3D Medical Images',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jihoon Cho', 'Jinah Park'],
       venue: 'WACV 2025', short: 'WACV 2025', img: 'assets/thumbs/vcm.webp', imgStill: 'assets/thumbs/vcm-still.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
-      links: { arxiv: 'https://arxiv.org/abs/2410.21826' }
+      links: { arxiv: 'https://arxiv.org/abs/2410.21826', poster: 'assets/posters/vcm.pdf' }
     }
   ],
 
