@@ -22,6 +22,7 @@ window.SITE = {
 
   // Months are unknown, so dates are years only. Use e.g. 'Sep 2026' once you fill them in.
   news: [
+    { date: '2026', html: '🎉 “MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models” is accepted to AAAI 2027.' },
     { date: '2026', html: '🏆 Our team CGVision won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>, <a href="https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11920&menu=83" target="_blank" rel="noopener">KAIST news</a>).' },
     { date: '2026', html: '🎉 “Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” is accepted to the 2nd BISCUIT Workshop at ECCV 2026 as an oral presentation.' },
     { date: '2026', html: '🎉 “Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” is accepted to ISBI 2026 as an oral presentation.' },
@@ -40,6 +41,13 @@ window.SITE = {
   // "*" after a name = equal contribution. '…' renders as "et al." (fill in when known).
   // img: thumbnail path. If empty, a venue tile is shown. links keys: paper, arxiv, code, project, video, poster.
   pubs: [
+    {
+      title: 'MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models',
+      authors: ['Suhyun Ahn', 'Hyunjun Park', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
+      venue: 'AAAI 2027', short: 'AAAI 2027', img: 'assets/thumbs/meshctrl.png',
+      tags: [],
+      links: {}
+    },
     {
       title: 'Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
@@ -102,7 +110,6 @@ window.SITE = {
   soonTitle: 'Coming soon · 2026',   // Year only. Do not add months or venues.
   // Under-review work: task only. No titles, method names, venues, results or figures.
   soon: [
-    { task: 'Controllable 3D medical image generation conditioned on anatomical surface meshes.' },
     { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.' },
     { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' },
     { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.' },
