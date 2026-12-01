@@ -51,14 +51,14 @@ window.SITE = {
       authors: ['Suhyun Ahn', 'Donggyu Lee', 'Jinah Park'],
       venue: 'IEEE Open Journal of Signal Processing (presented at ICASSP 2026)', short: 'OJSP 2026', img: 'assets/thumbs/ojsp.png',
       tags: [],
-      links: { poster: 'assets/posters/ojsp.pdf' }
+      links: { paper: 'https://doi.org/10.1109/OJSP.2025.3650437', poster: 'assets/posters/ojsp.pdf' }
     },
     {
       title: 'Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation',
       authors: ['Woohyun Jeong', 'Suhyun Ahn', 'Jinah Park'],
       venue: 'ISBI 2026', short: 'ISBI 2026', img: 'assets/thumbs/shape-guided.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
-      links: {}
+      links: { paper: 'https://doi.org/10.1109/ISBI61048.2026.11515789' }
     },
     {
       title: 'Towards Brain MRI Foundation Models for the Clinic: Findings from the FOMO25 Challenge',
@@ -73,28 +73,28 @@ window.SITE = {
       equal: true,
       venue: 'NeurIPS 2025', short: 'NeurIPS 2025', img: 'assets/thumbs/brainode.png',
       tags: [],
-      links: { poster: 'assets/posters/brainode.pdf' }
+      links: { paper: 'https://papers.nips.cc/paper_files/paper/2025/hash/abdc8c031aa6c6917c3b593166e5e340-Abstract-Conference.html', poster: 'assets/posters/brainode.pdf' }
     },
     {
       title: 'Are Medical Image Generative Models Biologically Trustworthy?',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jinah Park'],
       venue: '1st BISCUIT Workshop at ICCV 2025', short: 'ICCVW 2025', img: 'assets/thumbs/trust.png',
       tags: [{ text: 'Best Paper Award', kind: 'award' }, { text: 'Workshop', kind: 'plain' }],
-      links: { poster: 'assets/posters/trust.pdf' }
+      links: { paper: 'https://openaccess.thecvf.com/content/ICCV2025W/BISCUIT/html/Ahn_Are_Medical_Image_Generative_Models_Biologically_Trustworthy_ICCVW_2025_paper.html', poster: 'assets/posters/trust.pdf' }
     },
     {
       title: 'SAM3X: Efficient 3D-Aware Network for Medical Image Segmentation Using SAM',
       authors: ['Donggyu Lee', 'Suhyun Ahn', 'Seunghyuck Park', 'Jinah Park'],
       venue: 'ISBI 2025', short: 'ISBI 2025', img: 'assets/thumbs/sam3x.png',
       tags: [],
-      links: { poster: 'assets/posters/sam3x.pdf' }
+      links: { paper: 'https://doi.org/10.1109/ISBI60581.2025.10981074', poster: 'assets/posters/sam3x.pdf' }
     },
     {
       title: 'Volumetric Conditioning Module to Control Pretrained Diffusion Models for 3D Medical Images',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Jihoon Cho', 'Jinah Park'],
       venue: 'WACV 2025', short: 'WACV 2025', img: 'assets/thumbs/vcm.webp', imgStill: 'assets/thumbs/vcm-still.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
-      links: { arxiv: 'https://arxiv.org/abs/2410.21826', poster: 'assets/posters/vcm.pdf' }
+      links: { paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Ahn_Volumetric_Conditioning_Module_to_Control_Pretrained_Diffusion_Models_for_3D_WACV_2025_paper.html', arxiv: 'https://arxiv.org/abs/2410.21826', poster: 'assets/posters/vcm.pdf' }
     }
   ],
 
