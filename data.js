@@ -45,7 +45,7 @@ window.SITE = {
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
       venue: '2nd BISCUIT Workshop at ECCV 2026', short: 'ECCVW 2026', img: 'assets/thumbs/rethinking.png',
       tags: [{ text: 'Oral', kind: 'oral' }, { text: 'Best paper candidate', kind: 'candidate' }, { text: 'Workshop', kind: 'plain' }],
-      links: { poster: 'assets/posters/rethinking.pdf' }
+      links: { paper: 'https://openreview.net/forum?id=qIwzNeIpEC', poster: 'assets/posters/rethinking.pdf' }
     },
     {
       title: 'Adaptability of Vision Foundation Models for 3D Medical Image Segmentation',
