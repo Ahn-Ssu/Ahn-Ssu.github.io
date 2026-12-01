@@ -98,6 +98,7 @@ window.SITE = {
     }
   ],
 
+  soonTitle: 'Coming soon · 2026',   // Year only. Do not add months or venues.
   // Under-review work: task only. No titles, method names, venues, results or figures.
   soon: [
     { task: 'Controllable 3D medical image generation conditioned on anatomical surface meshes.' },
