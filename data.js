@@ -34,8 +34,8 @@ window.SITE = {
     { year: 2025, title: 'Best Paper Award', where: '1st BISCUIT Workshop at ICCV 2025', note: 'Are Medical Image Generative Models Biologically Trustworthy?' }
   ],
 
-  // Only publicly shareable roles. Leave empty to hide the section.
-  service: [],
+  // Reviewing roles only (venue and year). Never list paper IDs, reviews or scores. Leave empty to hide the section.
+  service: ['AAAI 2027', 'NeurIPS 2026', 'MICCAI 2026', 'ECCV 2026', 'MICCAI 2025'],
 
   // "*" after a name = equal contribution. '…' renders as "et al." (fill in when known).
   // img: thumbnail path. If empty, a venue tile is shown. links keys: paper, arxiv, code, project, video, poster.
@@ -105,7 +105,8 @@ window.SITE = {
     { task: 'Controllable 3D medical image generation conditioned on anatomical surface meshes.' },
     { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.' },
     { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' },
-    { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.' }
+    { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.' },
+    { task: 'Mapping regional subcortical shape variation to Alzheimer\'s disease and vascular biomarkers, and to subsequent clinical progression.' }
   ],
 
   // arXiv-only work (from DBLP). Delete the ones you do not want on the page.
