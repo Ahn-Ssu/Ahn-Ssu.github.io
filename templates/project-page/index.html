@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE_TEXT}}</title>
+  <meta name="description" content="{{TITLE_TEXT}} ({{VENUE_TEXT}})">
+  <meta name="theme-color" content="#2962ff">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p class="back"><a href="{{HOME}}">&larr; Suhyun Ahn</a></p>
+    <header>
+      <h1>{{TITLE}}</h1>
+      <p class="authors">{{AUTHORS}}</p>
+      <p class="affil">{{AFFIL}}</p>
+      <p class="venue">{{VENUE}}</p>
+      <p class="buttons">{{LINKS}}</p>
+    </header>
+
+    <figure class="teaser" id="teaser" hidden>
+      <img src="assets/teaser.png" alt="Teaser figure" onload="document.getElementById('teaser').hidden=false">
+    </figure>
+
+    <section>
+      <h2>Abstract</h2>
+      <p>{{ABSTRACT}}</p>
+    </section>
+
+    <section>
+      <h2>BibTeX</h2>
+      <pre><code>{{BIBTEX}}</code></pre>
+    </section>
+
+    <footer><p>© {{YEAR}} Suhyun Ahn</p></footer>
+  </main>
+</body>
+</html>
