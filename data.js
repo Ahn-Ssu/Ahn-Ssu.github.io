@@ -6,12 +6,12 @@ window.SITE = {
   affiliation: { text: 'School of Computing, KAIST', url: 'https://cs.kaist.ac.kr' },
   lab: { text: 'CGV Lab', url: 'https://cgv.kaist.ac.kr/' },
   advisor: { text: 'Prof. Jinah Park', url: '' },
-  photo: '',            // e.g. 'assets/photo.jpg'. Empty = initials circle.
+  photo: 'assets/photo.jpg',   // Empty = initials circle.
   bio: [
     'I work on generative models for longitudinal brain MRI: synthesizing how a brain changes with age and disease, and testing whether synthetic scans are anatomically trustworthy.',
     'Most of my papers sit between two questions. How do we build generators that respect individual anatomy, and how do we evaluate them beyond image similarity?'
   ],
-  links: { email: '', scholar: 'https://scholar.google.com/citations?user=J-VtmP4AAAAJ', github: '', linkedin: 'https://www.linkedin.com/in/suhyun-ahn-5583ab279/', dblp: 'https://dblp.org/search?q=Suhyun%20Ahn%20Jinah%20Park', cv: '' },
+  links: { email: 'ahn.ssu@kaist.ac.kr', scholar: 'https://scholar.google.com/citations?user=J-VtmP4AAAAJ', github: 'https://github.com/Ahn-Ssu', linkedin: 'https://www.linkedin.com/in/suhyun-ahn-5583ab279/', dblp: '', cv: '' },
   updated: 'December 2026',
 
   // A paper with  slug: 'vcm'  gets a [ Project ] link to projectBase + 'vcm/'.
@@ -20,11 +20,11 @@ window.SITE = {
 
   // Months are unknown, so dates are years only. Use e.g. 'Sep 2026' once you fill them in.
   news: [
-    { date: '2026', html: 'Our team <b>CGVision</b> won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>).' },
-    { date: '2026', html: '“Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” was accepted as an <b>oral</b> at the 2nd BISCUIT Workshop, ECCV 2026.' },
-    { date: '2026', html: '“Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” was accepted as an <b>oral</b> at ISBI 2026.' },
-    { date: '2025', html: '“Are Medical Image Generative Models Biologically Trustworthy?” received the <b>Best Paper Award</b> at the 1st BISCUIT Workshop, ICCV 2025.' },
-    { date: '2025', html: '“BrainODE” was accepted to NeurIPS 2025.' }
+    { date: '2026', html: '🏆 Our team CGVision won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>).' },
+    { date: '2026', html: '🎉 “Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” is accepted to the 2nd BISCUIT Workshop at ECCV 2026 as an oral presentation.' },
+    { date: '2026', html: '🎉 “Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” is accepted to ISBI 2026 as an oral presentation.' },
+    { date: '2025', html: '🏅 “Are Medical Image Generative Models Biologically Trustworthy?” received the <b>Best Paper Award</b> at the 1st BISCUIT Workshop at ICCV 2025.' },
+    { date: '2025', html: '🎉 “BrainODE” is accepted to NeurIPS 2025.' }
   ],
 
   awards: [
@@ -101,7 +101,8 @@ window.SITE = {
   soon: [
     { task: 'Controllable 3D medical image generation conditioned on anatomical surface meshes.' },
     { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.' },
-    { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' }
+    { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' },
+    { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.' }
   ],
 
   // arXiv-only work (from DBLP). Delete the ones you do not want on the page.

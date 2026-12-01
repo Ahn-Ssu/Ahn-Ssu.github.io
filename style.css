@@ -70,7 +70,11 @@ p { margin: 0 0 .7rem; }
   font-size: 2.6rem; font-weight: 700; letter-spacing: .02em;
 }
 .role, .lab { margin: 0; color: var(--muted); }
-.iconless { margin-top: .6rem; margin-bottom: 0; }
+.iconrow { display: flex; gap: 1rem; align-items: center; margin-top: .7rem; }
+.ico { display: inline-flex; height: 28px; color: var(--accent); border-radius: 4px; }
+.ico svg { height: 100%; width: auto; }
+.ico:hover { opacity: .72; text-decoration: none; }
+.news li { line-height: 1.55; }
 .bio { max-width: 68ch; }
 
 .news, .awards { list-style: none; margin: 0; padding: 0; }
