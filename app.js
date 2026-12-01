@@ -78,7 +78,7 @@
 
   var intro = h('div', { class: 'intro' }, h('h1', { text: S.name }), meta, lab, items.length ? linkRow : null);
   about.appendChild(h('div', { class: 'profile' }, avatar, intro));
-  (S.bio || []).forEach(function (p) { about.appendChild(h('p', { class: 'bio', text: p })); });
+  (S.bio || []).forEach(function (p) { about.appendChild(h('p', { class: 'bio', html: p })); });
 
   // ---------- News ----------
   if (S.news && S.news.length) {
