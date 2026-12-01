@@ -8,9 +8,10 @@ window.SITE = {
   advisor: { text: 'Prof. Jinah Park', url: '' },
   photo: 'assets/photo.jpg',   // Empty = initials circle.
   bio: [   // HTML allowed (links).
-    'I work on generative models for longitudinal brain MRI: synthesizing how a brain changes with age and disease, and testing whether synthetic scans are anatomically trustworthy.',
-    'Most of my papers sit between two questions. How do we build generators that respect individual anatomy, and how do we evaluate them beyond image similarity?',
-    'Part of this work is carried out within the <a href="https://sstdv-project.github.io/en/" target="_blank" rel="noopener">SSTDV project</a>, a collaboration on synthetic spatio-temporal data generation and evaluation.'
+    'I am interested in generative modeling and representation learning for full-resolution 3D medical imaging. Motivated by the limited anatomical fidelity of existing generative models, I explore geometry-aware generation, longitudinal disease modeling, and high-fidelity image transformation. My goal is to generate high-quality medical images across contrasts and time points by building on pretrained representations.',
+    'I am also interested in evaluating generative models beyond conventional image similarity, with a focus on anatomical fidelity and biological trustworthiness.',
+    'Beyond medical imaging, I explore controllable image and video generation using 3D shape and motion representations.',
+    'Part of my research is carried out within the <a href="https://sstdv-project.github.io/en/" target="_blank" rel="noopener">SSTDV project</a>, a collaboration on synthetic spatio-temporal data generation and evaluation.'
   ],
   links: { email: 'ahn.ssu@kaist.ac.kr', scholar: 'https://scholar.google.com/citations?user=J-VtmP4AAAAJ', github: 'https://github.com/Ahn-Ssu', linkedin: 'https://www.linkedin.com/in/suhyun-ahn-5583ab279/', dblp: '', cv: '' },
   updated: 'December 2026',
