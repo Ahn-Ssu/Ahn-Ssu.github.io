@@ -25,6 +25,7 @@ window.SITE = {
     { date: '2026', html: '🎉 “MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models” is accepted to AAAI 2027.' },
     { date: '2026', html: '🏆 Our team CGVision won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>, <a href="https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11920&menu=83" target="_blank" rel="noopener">KAIST news</a>).' },
     { date: '2026', html: '🎉 “Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” is accepted to the 2nd BISCUIT Workshop at ECCV 2026 as an oral presentation.' },
+    { date: '2026', html: '🎉 “Adaptability of Vision Foundation Models for 3D Medical Image Segmentation” is published in the IEEE Open Journal of Signal Processing and presented at ICASSP 2026 (OJSP track).' },
     { date: '2026', html: '🎉 “Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” is accepted to ISBI 2026 as an oral presentation.' },
     { date: '2025', html: '🏅 “Are Medical Image Generative Models Biologically Trustworthy?” received the <b>Best Paper Award</b> at the 1st BISCUIT Workshop at ICCV 2025 (<a href="https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11622&menu=83" target="_blank" rel="noopener">KAIST news</a>).' },
     { date: '2025', html: '🎉 “BrainODE” is accepted to NeurIPS 2025.' }
@@ -43,7 +44,8 @@ window.SITE = {
   pubs: [
     {
       title: 'MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models',
-      authors: ['Suhyun Ahn', 'Hyunjun Park', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
+      authors: ['Suhyun Ahn*', 'Hyunjun Park*', 'Wonjung Park*', 'Woojin Na', 'Jinah Park'],
+      equal: true,
       venue: 'AAAI 2027', short: 'AAAI 2027', img: 'assets/thumbs/meshctrl.png',
       tags: [],
       links: {}
