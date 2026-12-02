@@ -190,7 +190,9 @@
     var sl = h('ul', { class: 'pubs' });
     S.soon.forEach(function (x) {
       sl.appendChild(h('li', { class: 'pub' },
-        h('div', { class: 'thumb thumb-tile thumb-soon', 'aria-hidden': 'true', text: 'Coming soon' }),
+        x.img
+          ? h('img', { class: 'thumb', src: x.img, alt: '', loading: 'lazy' })
+          : h('div', { class: 'thumb thumb-tile thumb-soon', 'aria-hidden': 'true', text: 'Coming soon' }),
         h('div', { class: 'body' }, h('p', { class: 'soon-task', text: x.task }))));
     });
     ssn.appendChild(sl);

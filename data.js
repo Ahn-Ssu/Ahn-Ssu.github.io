@@ -110,12 +110,13 @@ window.SITE = {
   ],
 
   soonTitle: 'Coming soon · 2026',   // Year only. Do not add months or venues.
-  // Under-review work: task only. No titles, method names, venues, results or figures.
+  // Under-review work: task line + optional `img` (real input/output example, 600x400). No titles, method names or venues.
   soon: [
-    { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.' },
-    { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.' },
-    { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.' },
-    { task: 'Mapping regional subcortical shape variation to Alzheimer\'s disease and vascular biomarkers, and to subsequent clinical progression.' }
+    { task: '3D medical image super-resolution and cross-contrast translation from sparsely sampled acquisitions.', img: 'assets/thumbs/soon-sr.png' },
+    { task: 'Full-resolution longitudinal brain MRI prediction across ages and disease stages.', img: 'assets/thumbs/soon-longitudinal.png' },
+    { task: 'Motion-conditioned video generation: animating a subject from a reference image along a prescribed 3D motion sequence.', img: 'assets/thumbs/soon-motion.png' },
+    { task: 'Mapping regional subcortical shape variation to Alzheimer\'s disease and vascular biomarkers, and to subsequent clinical progression.', img: 'assets/thumbs/soon-subcortical.png' },
+    { task: 'Radiology report-conditioned generation of 3D CT volumes.', img: 'assets/thumbs/soon-ct.png' }
   ],
 
   // arXiv-only work (from DBLP). Delete the ones you do not want on the page.
