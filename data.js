@@ -32,7 +32,7 @@ window.SITE = {
   ],
 
   awards: [
-    { year: 2026, title: '1st place, Open Track', where: 'FOMO26 Challenge at MICCAI 2026', note: 'Team CGVision', url: 'https://fomo26.github.io/results/' },
+    { year: 2026, title: '1st place, Open Track', where: 'FOMO26 Challenge at MICCAI 2026', note: 'Team CGVision', url: 'https://fomo26.github.io/results/', cert: 'assets/certs/fomo26-open-1st.pdf' },
     { year: 2025, title: 'Best Paper Award', where: '1st BISCUIT Workshop at ICCV 2025', note: 'Are Medical Image Generative Models Biologically Trustworthy?' }
   ],
 

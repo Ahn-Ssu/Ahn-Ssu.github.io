@@ -102,7 +102,8 @@
         h('span', { class: 'date', text: '[' + a.year + ']' }),
         document.createTextNode(' '),
         a.url ? h('strong', null, link(a.title, a.url)) : h('strong', { text: a.title }),
-        document.createTextNode(', ' + a.where),
+        document.createTextNode(', ' + a.where + (a.cert ? ' ' : '')),
+        a.cert ? link('[ Certificate ]', a.cert) : null,
         a.note ? h('div', { class: 'sub', text: a.note }) : null);
       al.appendChild(li);
     });
