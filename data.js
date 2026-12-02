@@ -28,7 +28,7 @@ window.SITE = {
     { date: '2026', html: '🎉 “Adaptability of Vision Foundation Models for 3D Medical Image Segmentation” is published in the IEEE Open Journal of Signal Processing and presented at ICASSP 2026 (OJSP track).' },
     { date: '2026', html: '🎉 “Shape-Guided Self-Supervised Learning for Intracranial Aneurysm Segmentation” is accepted to ISBI 2026 as an oral presentation.' },
     { date: '2025', html: '🏅 “Are Medical Image Generative Models Biologically Trustworthy?” received the <b>Best Paper Award</b> at the 1st BISCUIT Workshop at ICCV 2025 (<a href="https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11622&menu=83" target="_blank" rel="noopener">KAIST news</a>).' },
-    { date: '2025', html: '🎉 “BrainODE” is accepted to NeurIPS 2025.' }
+    { date: '2025', html: '🎉 “BrainODE: Neural Shape Dynamics for Age- and Disease-aware Brain Trajectories” is accepted to NeurIPS 2025.' }
   ],
 
   awards: [
