@@ -46,6 +46,7 @@
     if (S.advisor && S.advisor.text) {
       lab.appendChild(document.createTextNode(', advised by '));
       lab.appendChild(maybeLink(S.advisor));
+      if (S.advisor.note) lab.appendChild(document.createTextNode(' (' + S.advisor.note + ')'));
     }
   }
 

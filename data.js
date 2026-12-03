@@ -5,7 +5,7 @@ window.SITE = {
   role: 'Ph.D. student',
   affiliation: { text: 'School of Computing, KAIST', url: 'https://cs.kaist.ac.kr' },
   lab: { text: 'CGV Lab', url: 'https://cgv.kaist.ac.kr/' },
-  advisor: { text: 'Prof. Jinah Park', url: '' },
+  advisor: { text: 'Prof. Jinah Park', url: 'https://scholar.google.com/citations?user=cys-jlsAAAAJ&hl=en', note: 'PI' },
   photo: 'assets/photo.jpg',   // Empty = initials circle.
   bio: [   // HTML allowed (links).
     'I am interested in generative modeling and representation learning for full-resolution 3D medical imaging. Motivated by the limited anatomical fidelity of existing generative models, I explore geometry-aware generation, longitudinal disease modeling, and high-fidelity image transformation. My goal is to generate high-quality medical images across contrasts and time points by building on pretrained representations.',
