@@ -110,7 +110,7 @@ window.SITE = {
     {
       title: 'Lateral Ventricle Shape Modeling using Peripheral Area Projection for Longitudinal Analysis',
       authors: ['Wonjung Park', 'Suhyun Ahn', 'Jinah Park'],
-      venue: 'MIUA 2024 (short paper)', short: 'MIUA 2024', img: 'assets/thumbs/perinet.png',
+      venue: 'MIUA 2024 (conference abstract)', short: 'MIUA 2024', img: 'assets/thumbs/perinet.png',
       tags: [],
       links: { paper: 'https://doi.org/10.3389/978-2-8325-1244-9', arxiv: 'https://arxiv.org/abs/2410.07148' }   // paper = Frontiers MIUA 2024 book of abstracts (p. 63); no per-paper DOI.
     }
