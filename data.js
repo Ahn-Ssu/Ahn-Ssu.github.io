@@ -106,6 +106,13 @@ window.SITE = {
       venue: 'WACV 2025', short: 'WACV 2025', img: 'assets/thumbs/vcm.webp', imgStill: 'assets/thumbs/vcm-still.png',
       tags: [{ text: 'Oral', kind: 'oral' }],
       links: { paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Ahn_Volumetric_Conditioning_Module_to_Control_Pretrained_Diffusion_Models_for_3D_WACV_2025_paper.html', arxiv: 'https://arxiv.org/abs/2410.21826', poster: 'assets/posters/vcm.pdf' }
+    },
+    {
+      title: 'Lateral Ventricle Shape Modeling using Peripheral Area Projection for Longitudinal Analysis',
+      authors: ['Wonjung Park', 'Suhyun Ahn', 'Jinah Park'],
+      venue: 'MIUA 2024 (short paper)', short: 'MIUA 2024', img: 'assets/thumbs/perinet.png',
+      tags: [],
+      links: { paper: 'https://doi.org/10.3389/978-2-8325-1244-9', arxiv: 'https://arxiv.org/abs/2410.07148' }   // paper = Frontiers MIUA 2024 book of abstracts (p. 63); no per-paper DOI.
     }
   ],
 
@@ -132,12 +139,6 @@ window.SITE = {
       authors: ['Jihoon Cho', 'Suhyun Ahn', 'Beomju Kim', '…', 'Jonghye Woo', 'Jinah Park'],
       venue: 'arXiv 2024', short: 'arXiv 2024', img: 'assets/thumbs/labeleff.png', tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2407.12329' }
-    },
-    {
-      title: 'Lateral Ventricle Shape Modeling using Peripheral Area Projection for Longitudinal Analysis',
-      authors: ['Wonjung Park', 'Suhyun Ahn', 'Jinah Park'],
-      venue: 'arXiv 2024', short: 'arXiv 2024', img: 'assets/thumbs/perinet.png', tags: [],
-      links: { arxiv: 'https://arxiv.org/abs/2410.07148' }
     }
   ]
 };
