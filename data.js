@@ -7,10 +7,11 @@ window.SITE = {
   lab: { text: 'CGV Lab', url: 'https://cgv.kaist.ac.kr/' },
   advisor: { text: 'Prof. Jinah Park', url: 'https://scholar.google.com/citations?user=cys-jlsAAAAJ&hl=en', note: 'PI' },
   photo: 'assets/photo.jpg',   // Empty = initials circle.
-  bio: [   // HTML allowed (links).
-    'I am interested in generative modeling and representation learning for full-resolution 3D medical imaging. Motivated by the limited anatomical fidelity of existing generative models, I explore geometry-aware generation, longitudinal disease modeling, and high-fidelity image transformation. My goal is to generate high-quality medical images across contrasts and time points by building on pretrained representations.',
-    'I am also interested in evaluating generative models beyond conventional image similarity, with a focus on anatomical fidelity and biological trustworthiness.',
-    'Beyond medical imaging, I explore controllable image and video generation using 3D shape and motion representations.',
+  bio: [   // HTML allowed (links, <strong>).
+    'My research interests lie in <strong>generative modeling, representation learning, and computer vision</strong>. I am particularly interested in understanding what pretrained models have learned, identifying which capabilities should be retained, and developing methods to extend them to new tasks and data domains by incorporating domain-specific priors and task-specific constraints.',
+    'My research primarily focuses on 3D medical imaging, where complex geometric structures, heterogeneous observations, and temporal dynamics pose unique challenges to generative models. I explore geometry-aware conditioning, pretrained representation transfer, and continuous-time generative modeling, alongside evaluation methods that reveal limitations beyond conventional measures of image fidelity.',
+    'Ultimately, I aim to develop generative models that go beyond synthesizing visually realistic observations, enabling reliable analysis, prediction, and understanding of the underlying systems.',
+    'Beyond medical imaging, I investigate how spatial understanding and geometric representations can enable more precise control over image and video generation.',
     'Part of my research is carried out within the <a href="https://sstdv-project.github.io/en/" target="_blank" rel="noopener">SSTDV project</a>, a collaboration on synthetic spatio-temporal data generation and evaluation.'
   ],
   links: { email: 'ahn.ssu@kaist.ac.kr', scholar: 'https://scholar.google.com/citations?user=J-VtmP4AAAAJ', github: 'https://github.com/Ahn-Ssu', linkedin: 'https://www.linkedin.com/in/suhyun-ahn-5583ab279/', dblp: '', cv: '' },
