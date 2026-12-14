@@ -75,7 +75,7 @@ p { margin: 0 0 .7rem; }
 .ico svg { height: 100%; width: auto; }
 .ico:hover { opacity: .72; text-decoration: none; }
 .news li { line-height: 1.55; }
-.bio { max-width: 68ch; }
+.bio { max-width: none; }   /* same width as the sections below */
 
 .news, .awards { list-style: none; margin: 0; padding: 0; }
 .news li, .awards li { margin-bottom: .55rem; }
