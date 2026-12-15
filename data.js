@@ -55,7 +55,7 @@ window.SITE = {
       title: 'Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity',
       authors: ['Suhyun Ahn', 'Wonjung Park', 'Woojin Na', 'Jinah Park'],
       venue: '2nd BISCUIT Workshop at ECCV 2026', short: 'ECCVW 2026', img: 'assets/thumbs/rethinking.png',
-      tags: [{ text: 'Oral', kind: 'oral' }, { text: 'Best paper candidate', kind: 'candidate' }, { text: 'Workshop', kind: 'plain' }],
+      tags: [{ text: 'Oral', kind: 'oral' }, { text: 'Best paper finalist', kind: 'candidate' }, { text: 'Workshop', kind: 'plain' }],
       links: { paper: 'https://openreview.net/forum?id=qIwzNeIpEC', poster: 'assets/posters/rethinking.pdf' }
     },
     {
