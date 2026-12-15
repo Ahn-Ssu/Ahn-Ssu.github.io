@@ -49,7 +49,7 @@ window.SITE = {
       equal: true,
       venue: 'AAAI 2027', short: 'AAAI 2027', img: 'assets/thumbs/meshctrl.png',
       tags: [],
-      links: {}
+      links: { project: 'https://hjpark02.github.io/MeshCtrl/' }   // hosted under Hyunjun Park's account, so set directly (no slug)
     },
     {
       title: 'Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity',
