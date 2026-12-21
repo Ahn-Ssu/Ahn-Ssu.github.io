@@ -38,7 +38,7 @@ window.SITE = {
   ],
 
   // Reviewing roles only (venue and year). Never list paper IDs, reviews or scores. Leave empty to hide the section.
-  service: ['AAAI 2027', 'NeurIPS 2026', 'MICCAI 2026', 'ECCV 2026', 'MICCAI 2025'],
+  service: ['CVPR 2027', 'AAAI 2027', 'NeurIPS 2026', 'MICCAI 2026', 'ECCV 2026', 'MICCAI 2025'],
 
   // "*" after a name = equal contribution. '…' renders as "et al." (fill in when known).
   // img: thumbnail path. If empty, a venue tile is shown. links keys: paper, arxiv, code, project, video, poster.
