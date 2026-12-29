@@ -23,6 +23,7 @@ window.SITE = {
 
   // Months are unknown, so dates are years only. Use e.g. 'Sep 2026' once you fill them in.
   news: [
+    { date: '2026', html: '🎉 “Towards Brain MRI Foundation Models for the Clinic: Findings from the FOMO25 Challenge” is accepted to Medical Image Analysis.' },
     { date: '2026', html: '🎉 “MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models” is accepted to AAAI 2027.' },
     { date: '2026', html: '🏆 Our team CGVision won <b>1st place in the Open Track</b> of the FOMO26 Challenge at MICCAI 2026 (<a href="https://fomo26.github.io/results/" target="_blank" rel="noopener">results</a>, <a href="https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11920&menu=83" target="_blank" rel="noopener">KAIST news</a>).' },
     { date: '2026', html: '🎉 “Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity” is accepted to the 2nd BISCUIT Workshop at ECCV 2026 as an oral presentation.' },
@@ -75,7 +76,7 @@ window.SITE = {
     {
       title: 'Towards Brain MRI Foundation Models for the Clinic: Findings from the FOMO25 Challenge',
       authors: ['Asbjørn Munk', '…', 'Suhyun Ahn', '…', 'Jinah Park', '…', 'Mads Nielsen'],
-      venue: 'arXiv 2026 (FOMO25 Challenge, MICCAI 2025)', short: 'arXiv 2026', img: 'assets/thumbs/fomo25-pca.png',
+      venue: 'Medical Image Analysis (FOMO25 Challenge, MICCAI 2025)', short: 'MedIA 2026', img: 'assets/thumbs/fomo25-pca.png',
       tags: [],
       links: { arxiv: 'https://arxiv.org/abs/2604.11679' }
     },
