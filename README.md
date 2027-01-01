@@ -8,7 +8,7 @@ Plain HTML/CSS/JS. No build step. All content lives in `data.js`.
 |---|---|
 | `data.js` | Everything you edit: bio, links, news, awards, papers |
 | `index.html`, `style.css`, `app.js` | Layout and rendering. Rarely touched |
-| `assets/` | Put `photo.jpg` and paper thumbnails here (create the folder) |
+| `assets/` | `photo.jpg`, `figs/` (paper pictures), `thumbs/` (older single pictures, Coming Soon), `posters/`, `certs/`, `og.png` (link preview) |
 
 ## Deploy
 
@@ -29,9 +29,12 @@ Open `http://localhost:8000`.
 
 ## Updating
 
-- New paper: copy one block in `pubs`, put it at the top (newest first).
-- Thumbnail: save the teaser figure as `assets/thumbs/<name>.png` (about 300x200) and set `img: 'assets/thumbs/<name>.png'`. Without `img`, a venue tile is shown.
-- Link row: fill `links: { arxiv: '...', code: '...', project: '...' }`. Empty ones are hidden.
+- New paper: copy one block in `pubs`, put it at the top (newest first), and give it a new `id`. `CLAUDE.md` has the full steps.
+- Pictures: save up to three 1056x704 (3:2) images as `assets/figs/<id>-1.jpg` and so on, and list them in `figs: [{ src, cap, alt }]`. Visitors swipe through them and click to enlarge. A single `img: '...'` also works. Without any, a venue tile is shown.
+- Research topic: add the paper's `id` to `papers` of a theme in `research`. The colored label above the title appears by itself.
+- Selected: `selected: true` shows the paper before "All" is clicked.
+- News: add `{ date: 'Dec 2026', html: '...' }` at the top of `news`. Link a paper with `<a href="#pub-<id>">`. The first `newsFirst` items show before "Show All News".
+- Links: fill `links: { paper: '...', arxiv: '...', code: '...', project: '...', video: '...', poster: '...' }`. Empty ones are hidden. `bib` fills the Copy BibTeX button.
 - `*` after a name = equal contribution. Set `equal: true` on that paper to show the note.
 - Any empty string or empty list hides that part of the page.
 
